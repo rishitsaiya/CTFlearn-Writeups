@@ -74,8 +74,6 @@ I wrote [`exploit.py`](./exploit.py) to read all 192 vectors from the binary and
 
 ```python
 #!/usr/bin/env python3
-"""CTFlearn - Not so fast. Recover the flag from the range initializers."""
-
 import re
 import struct
 from pathlib import Path
